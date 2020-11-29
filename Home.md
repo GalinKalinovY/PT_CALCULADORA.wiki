@@ -10,11 +10,11 @@
 
 ## Calculadora Normal
 
-![](https://user-images.githubusercontent.com/71660913/100554999-23fb7800-3299-11eb-9729-e2051b1fcfce.png)
+![](https://user-images.githubusercontent.com/71660913/100550780-90b44980-327c-11eb-89fc-c0f9cb5064e9.png)
 
 **Aqui està dividida en 2 parts, podem moure la taula canviant les propietats.**
 
-![](https://user-images.githubusercontent.com/71660913/100550780-90b44980-327c-11eb-89fc-c0f9cb5064e9.png)
+![](https://user-images.githubusercontent.com/71660913/100554999-23fb7800-3299-11eb-9729-e2051b1fcfce.png)
 
 **Podem veure que s'ha pogut moure de posicio. Les operacions també funcionen corectament. Si cliquem massa operacions ens saltarà un avis, igual que amb els punts.**
 
