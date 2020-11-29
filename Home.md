@@ -43,3 +43,9 @@
 **Ens dona tota la informació de la web, el host, sistema operatiu..etc.**
 
 ![](https://user-images.githubusercontent.com/71660913/100550877-55664a80-327d-11eb-9a54-506b58ce7bde.png)
+
+## Configuració
+
+**En aquesta part només tenim la resolució de la pantalla. La part que posicione la calculadora està en cada una.**
+
+![](https://user-images.githubusercontent.com/71660913/100555689-848cb400-329d-11eb-9132-28ffb4a1bcc6.png)
