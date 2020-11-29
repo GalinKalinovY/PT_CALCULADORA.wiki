@@ -10,7 +10,7 @@
 
 ## Calculadora Normal
 
-![](https://user-images.githubusercontent.com/71660913/100550780-90b44980-327c-11eb-89fc-c0f9cb5064e9.png)
+![](https://user-images.githubusercontent.com/71660913/100554999-23fb7800-3299-11eb-9729-e2051b1fcfce.png)
 
 **Aqui està dividida en 2 parts, podem moure la taula canviant les propietats.**
 
@@ -20,6 +20,12 @@
 
 ![](https://user-images.githubusercontent.com/71660913/100550836-f30d4a00-327c-11eb-9b0c-555c6310f2e2.png)
 
+**També controlem que no és cliquin mes de una operació**
+
+![](https://user-images.githubusercontent.com/71660913/100555035-51e0bc80-3299-11eb-8b97-8ddf8f27f8af.png)
+
+**Fem un control de el màxim de números i operacions clicades.**
+![](https://user-images.githubusercontent.com/71660913/100555424-adac4500-329b-11eb-80c6-3effa78389ae.png)
 
 ***
 
